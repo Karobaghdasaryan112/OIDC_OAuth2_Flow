@@ -1,0 +1,9 @@
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\IdentityServer\obj\Debug\net7.0\IdentityServer.csproj.AssemblyReference.cache
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\IdentityServer\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\IdentityServer\obj\Debug\net7.0\IdentityServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\IdentityServer\obj\Debug\net7.0\IdentityServer.AssemblyInfoInputs.cache
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\IdentityServer\obj\Debug\net7.0\IdentityServer.AssemblyInfo.cs
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\IdentityServer\obj\Debug\net7.0\IdentityServer.csproj.CoreCompileInputs.cache
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\IdentityServer\obj\Debug\net7.0\IdentityServer.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\IdentityServer\obj\Debug\net7.0\IdentityServer.RazorAssemblyInfo.cache
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\IdentityServer\obj\Debug\net7.0\IdentityServer.RazorAssemblyInfo.cs

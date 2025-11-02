@@ -1,0 +1,11 @@
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\BlazroWebAssemblyUI\Shared\bin\Debug\net7.0\BlazroWebAssemblyUI.Shared.deps.json
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\BlazroWebAssemblyUI\Shared\bin\Debug\net7.0\BlazroWebAssemblyUI.Shared.dll
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\BlazroWebAssemblyUI\Shared\bin\Debug\net7.0\BlazroWebAssemblyUI.Shared.pdb
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\BlazroWebAssemblyUI.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\BlazroWebAssemblyUI.Shared.AssemblyInfoInputs.cache
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\BlazroWebAssemblyUI.Shared.AssemblyInfo.cs
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\BlazroWebAssemblyUI.Shared.csproj.CoreCompileInputs.cache
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\BlazroWebAssemblyUI.Shared.dll
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\refint\BlazroWebAssemblyUI.Shared.dll
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\BlazroWebAssemblyUI.Shared.pdb
+C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\ref\BlazroWebAssemblyUI.Shared.dll

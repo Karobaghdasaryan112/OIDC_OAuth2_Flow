@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "IdentityServer\\IdentityServer.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
