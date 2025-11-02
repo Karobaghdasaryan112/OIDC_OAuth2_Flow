@@ -136,7 +136,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 174,
-          "SelectedChildIndex": 17,
+          "SelectedChildIndex": 18,
           "Children": [
             {
               "$type": "Bookmark",
@@ -163,6 +163,10 @@
               "Name": "ST:18:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "00000000000000_CreateIdentitySchema.cs",
@@ -172,8 +176,7 @@
               "RelativeToolTip": "IdentityServer\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-02T08:18:40.515Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-02T08:18:40.515Z"
             },
             {
               "$type": "Document",
@@ -185,8 +188,7 @@
               "RelativeToolTip": "IdentityServer\\Controllers\\AuthorizationController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T23:01:41.152Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-01T23:01:41.152Z"
             },
             {
               "$type": "Document",
@@ -257,8 +259,7 @@
               "RelativeToolTip": "IdentityServer\\Program.cs",
               "ViewState": "AgIAADkAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T15:10:29.892Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-01T15:10:29.892Z"
             },
             {
               "$type": "Document",
@@ -270,8 +271,7 @@
               "RelativeToolTip": "IdentityServer\\Data\\ApplicationDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T18:12:25.109Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-01T18:12:25.109Z"
             },
             {
               "$type": "Document",
@@ -283,8 +283,7 @@
               "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.authentication\\7.0.19\\staticwebassets\\AuthenticationService.js",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAADoMgQAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2025-11-01T21:05:00.5Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-01T21:05:00.5Z"
             },
             {
               "$type": "Document",
@@ -296,8 +295,7 @@
               "RelativeToolTip": "IdentityServer\\Data\\Migrations\\20251101212706_InitialSeeder.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T21:27:06.155Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-01T21:27:06.155Z"
             },
             {
               "$type": "Document",
@@ -307,7 +305,7 @@
               "RelativeDocumentMoniker": "IdentityServer\\Data\\Migrations\\20251101181343_OpenIddictDbSet.cs",
               "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\Migrations\\20251101181343_OpenIddictDbSet.cs",
               "RelativeToolTip": "IdentityServer\\Data\\Migrations\\20251101181343_OpenIddictDbSet.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABpAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAABbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-01T18:13:43.364Z",
               "EditorCaption": ""
@@ -358,8 +356,7 @@
               "RelativeToolTip": "IdentityServer\\Data\\Migrations\\20251101181157_InitialCreate.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T18:11:58.054Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-01T18:11:58.054Z"
             },
             {
               "$type": "Document",
@@ -382,8 +379,7 @@
               "RelativeToolTip": "IdentityServer\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-01T18:10:23.774Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-01T18:10:23.774Z"
             },
             {
               "$type": "Document",
@@ -570,7 +566,7 @@
               "RelativeDocumentMoniker": "IdentityServer\\Data\\Seeders\\OpenIddictSeeder.cs",
               "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\Seeders\\OpenIddictSeeder.cs",
               "RelativeToolTip": "IdentityServer\\Data\\Seeders\\OpenIddictSeeder.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAIwEYAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBYAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-01T18:49:23.622Z",
               "EditorCaption": ""
