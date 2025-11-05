@@ -1,7 +1,7 @@
 {
   "entryAssembly": "BlazroWebAssemblyUI.Client",
   "resources": {
-    "hash": "sha256-dqKitIBNbpn5AGldXJjGax9VndOQqnOzjx3ao3NqClE=",
+    "hash": "sha256-257enQ4FeDFgfOZQU6rv2ah2uWjcPYaTRrvZy9bmXGI=",
     "runtime": {
       "dotnet.js": "sha256-eaJTmow4t8eE7FZMZR5Ja41JMOefGCbIYDTdpclGsac=",
       "dotnet.timezones.blat": "sha256-gbATD5HDsHYtW8vdPYh9iSBY4O5CjvMeCSF5xXWF1xo=",
@@ -206,12 +206,12 @@
       "mscorlib.dll": "sha256-HYyp9hO+GKFyupcEiY1PxtBBXbHzefsO3Q8RiQTaNCA=",
       "netstandard.dll": "sha256-N5CcC3sLzGBesbmeJAp5bwxABN9u7SwkIO5qfFjzoik=",
       "System.Private.CoreLib.dll": "sha256-bJS1DJmhjP7PvegYG+Z8O9EDtRY78HKinA3LUMVLlSQ=",
-      "BlazroWebAssemblyUI.Shared.dll": "sha256-km72+cqkFzaYxMVGkgfbc54/OInLbWh4rR90wY+q5m8=",
-      "BlazroWebAssemblyUI.Client.dll": "sha256-z7hFN7Q/QYA/IztraQNBQAQhxghfUTXQzinHM5eufp4="
+      "BlazroWebAssemblyUI.Shared.dll": "sha256-Pib/DHNBn40UVzYmGIVukF/7gfY9L2FDh/tg/3OZoKg=",
+      "BlazroWebAssemblyUI.Client.dll": "sha256-iaUDX5ekSi+yMaOwGpYtmnfzLNEgkD1brI4z2Q/hbbI="
     },
     "pdb": {
-      "BlazroWebAssemblyUI.Shared.pdb": "sha256-ARYskXz0UfgOfBaN3AcOGcGfBnDittxvF/yvZM039dE=",
-      "BlazroWebAssemblyUI.Client.pdb": "sha256-/EinSqwSMeyPkSfieM1RS/QSDB4I49mu1Abh52dnLkY="
+      "BlazroWebAssemblyUI.Shared.pdb": "sha256-kUhHTqprWg88CFrwB5U6TvgD/gnk4fTUZ6S+c7T+4Ek=",
+      "BlazroWebAssemblyUI.Client.pdb": "sha256-mesHz9eCMrNZHBCu3mGbD8mqnhPRjV1rT+eCEWe3pnc="
     },
     "runtimeAssets": {
       "dotnet.wasm": {

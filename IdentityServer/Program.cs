@@ -11,8 +11,9 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection") ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
+
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
-    options.UseSqlServer(connectionString));
+    options.UseSqlite(connectionString));
 
 
 builder.Services.AddDefaultIdentity<IdentityUser>(options => options.SignIn.RequireConfirmedAccount = true)
@@ -26,24 +27,20 @@ var secretKey = builder.Configuration.GetSection("JwtSettings")["SecretKey"];
 
 
 //OpenIddict configuration
-
 builder.Services.AddOpenIddict(builder =>
 {
     builder.AddServer(serverBuilder =>
     {
         serverBuilder
         .AllowAuthorizationCodeFlow()
+        .RequireProofKeyForCodeExchange()
         .AllowClientCredentialsFlow()
-        .AllowRefreshTokenFlow()
         .SetTokenEndpointUris("/connect/token")
-        .SetAuthorizationEndpointUris("/connect/authorize")
-        .SetConfigurationEndpointUris("/.well-known/openid-configuration")
+        .SetAuthorizationEndpointUris("connect/authorize")
         .AddDevelopmentEncryptionCertificate()
         .AddDevelopmentSigningCertificate()
         .UseAspNetCore()
         .EnableAuthorizationEndpointPassthrough();
-        
-
 
     }).AddCore(coreBuilder =>
     {
@@ -65,7 +62,7 @@ builder.Services.AddCors(builder =>
         policy.AllowAnyHeader()
               .AllowAnyMethod()
               .AllowCredentials()
-              .WithOrigins("https://localhost:7178");    
+              .WithOrigins("https://localhost:7178");
     });
 });
 //End OpenIddict configuration
@@ -100,12 +97,12 @@ else
     app.UseExceptionHandler("/Home/Error");
     app.UseHsts();
 }
-app.Use(async (context, next) =>
-{
-    context.Response.Headers.Remove("X-Frame-Options");
-    context.Response.Headers.Add("X-Frame-Options", "ALLOW-FROM https://localhost:7178/");
-    await next();
-});
+
+//app.Use(async (context, next) =>
+//{
+//    context.Response.Headers.Remove("X-Frame-Options");
+//    await next();
+//});
 
 
 app.UseHttpsRedirection();
@@ -116,6 +113,7 @@ app.UseCors();
 
 app.UseAuthentication();
 app.UseAuthorization();
+
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}");

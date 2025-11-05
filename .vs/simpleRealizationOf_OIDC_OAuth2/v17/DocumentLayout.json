@@ -1,132 +1,137 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\",
+  "WorkspaceRootPath": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\data\\migrations\\20251101181343_openiddictdbset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\data\\migrations\\20251101181343_openiddictdbset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\controllers\\authorizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\controllers\\authorizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\data\\seeders\\openiddictseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\data\\seeders\\openiddictseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\blazrowebassemblyui\\client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|solutionrelative:blazrowebassemblyui\\client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\blazrowebassemblyui\\client\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|solutionrelative:blazrowebassemblyui\\client\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\blazrowebassemblyui\\client\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|solutionrelative:blazrowebassemblyui\\client\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\karapet.baghdasaryan\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.authentication\\7.0.19\\staticwebassets\\AuthenticationService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\areas\\identity\\pages\\account\\manage\\changepassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\areas\\identity\\pages\\account\\manage\\changepassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\areas\\identity\\pages\\account\\externallogin.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\areas\\identity\\pages\\account\\externallogin.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\areas\\identity\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\areas\\identity\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\blazrowebassemblyui\\client\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|solutionrelative:blazrowebassemblyui\\client\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\karapet.baghdasaryan\\AppData\\Local\\SourceServer\\a4a9aaf5b7f35abf73c1d28d68ac58c69ac342f8af11ded3bccbb9526a2a8b03\\IdentityServer\\Controllers\\AuthorizationController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\karob\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.authentication\\7.0.19\\staticwebassets\\AuthenticationService.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\data\\migrations\\20251101212706_initialseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\data\\migrations\\20251101212706_initialseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\data\\migrations\\00000000000000_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\data\\migrations\\00000000000000_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\data\\migrations\\20251101181157_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\data\\migrations\\20251101181157_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\controllers\\authorizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\controllers\\authorizationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\blazrowebassemblyui\\client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|solutionrelative:blazrowebassemblyui\\client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\blazrowebassemblyui\\client\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|solutionrelative:blazrowebassemblyui\\client\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\identityserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\identityserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\identityserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\areas\\identity\\pages\\account\\externallogin.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\areas\\identity\\pages\\account\\externallogin.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\identityserver.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\identityserver.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
       "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\identityserver.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\blazrowebassemblyui\\client\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|solutionrelative:blazrowebassemblyui\\client\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\blazrowebassemblyui\\client\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|solutionrelative:blazrowebassemblyui\\client\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\blazrowebassemblyui\\client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\blazrowebassemblyui\\client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|solutionrelative:blazrowebassemblyui\\client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\blazrowebassemblyui\\client\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|solutionrelative:blazrowebassemblyui\\client\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\blazrowebassemblyui\\client\\blazrowebassemblyui.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\blazrowebassemblyui\\client\\blazrowebassemblyui.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{4639ED5E-071A-4113-9E9D-14DE8A260371}|BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj|solutionrelative:blazrowebassemblyui\\client\\blazrowebassemblyui.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\WebAssemblyUI\\Client\\MainLayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebAssemblyUI\\Client\\MainLayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\WebAssemblyUI\\Client\\MainLayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D573DC14-8C4E-4F85-81B2-B7F2878D9527}|BlazroWebAssemblyUI\\Shared\\BlazroWebAssemblyUI.Shared.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\blazrowebassemblyui\\shared\\sharedclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D573DC14-8C4E-4F85-81B2-B7F2878D9527}|BlazroWebAssemblyUI\\Shared\\BlazroWebAssemblyUI.Shared.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\blazrowebassemblyui\\shared\\sharedclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D573DC14-8C4E-4F85-81B2-B7F2878D9527}|BlazroWebAssemblyUI\\Shared\\BlazroWebAssemblyUI.Shared.csproj|solutionrelative:blazrowebassemblyui\\shared\\sharedclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\karob\\AppData\\Local\\Temp\\.vsdbgsrc\\c5a97e4e2bf154308543b519e39df69d65a6673c44714367671dc8a2d4ce1213\\ManualResetEventSlim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\data\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\data\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\helpers\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\helpers\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\helpers\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90A53FA4-FE47-4272-B8C1-7C40DA4425EA}|API_First\\API_First.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\api_first\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90A53FA4-FE47-4272-B8C1-7C40DA4425EA}|API_First\\API_First.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\api_first\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90A53FA4-FE47-4272-B8C1-7C40DA4425EA}|API_First\\API_First.csproj|solutionrelative:api_first\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\areas\\identity\\pages\\account\\manage\\managenavpages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\areas\\identity\\pages\\account\\manage\\managenavpages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\areas\\identity\\pages\\account\\manage\\managenavpages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\areas\\identity\\pages\\account\\manage\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\areas\\identity\\pages\\account\\manage\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\areas\\identity\\pages\\account\\manage\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karob\\source\\repos\\simplerealizationof_oidc_oauth2\\identityserver\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|c:\\users\\karapet.baghdasaryan\\source\\repos\\oidc_oauth2_flow\\identityserver\\migrations\\20251103070553_initialcreatesqlite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA2E943A-DB49-44BB-9AA1-2CAFCAD08FF3}|IdentityServer\\IdentityServer.csproj|solutionrelative:identityserver\\migrations\\20251103070553_initialcreatesqlite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -136,16 +141,8 @@
       "DocumentGroups": [
         {
           "DockedHeight": 174,
-          "SelectedChildIndex": 18,
+          "SelectedChildIndex": 21,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:1:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
@@ -164,302 +161,304 @@
             },
             {
               "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
               "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{99b8fa2f-ab90-4f57-9c32-949f146f1914}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "IdentityServer\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "IdentityServer\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T08:16:16.706Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "00000000000000_CreateIdentitySchema.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
-              "RelativeDocumentMoniker": "IdentityServer\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
-              "RelativeToolTip": "IdentityServer\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-02T08:18:40.515Z"
+              "Title": "AuthenticationService.js",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.authentication\\7.0.19\\staticwebassets\\AuthenticationService.js",
+              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.authentication\\7.0.19\\staticwebassets\\AuthenticationService.js",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.authentication\\7.0.19\\staticwebassets\\AuthenticationService.js",
+              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.authentication\\7.0.19\\staticwebassets\\AuthenticationService.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAB0MwQAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-03T07:32:49.98Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "AuthorizationController.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Controllers\\AuthorizationController.cs",
-              "RelativeDocumentMoniker": "IdentityServer\\Controllers\\AuthorizationController.cs",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Controllers\\AuthorizationController.cs",
-              "RelativeToolTip": "IdentityServer\\Controllers\\AuthorizationController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Program.cs",
+              "RelativeDocumentMoniker": "IdentityServer\\Program.cs",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Program.cs",
+              "RelativeToolTip": "IdentityServer\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAowDkAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T23:01:41.152Z"
+              "WhenOpened": "2025-11-01T15:10:29.892Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "SharedClass.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Shared\\SharedClass.cs",
-              "RelativeDocumentMoniker": "BlazroWebAssemblyUI\\Shared\\SharedClass.cs",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Shared\\SharedClass.cs",
-              "RelativeToolTip": "BlazroWebAssemblyUI\\Shared\\SharedClass.cs",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Client\\Program.cs",
+              "RelativeDocumentMoniker": "BlazroWebAssemblyUI\\Client\\Program.cs",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Client\\Program.cs",
+              "RelativeToolTip": "BlazroWebAssemblyUI\\Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowCoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T20:36:47.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "IdentityServer\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "IdentityServer\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T20:43:19.056Z"
+              "WhenOpened": "2025-11-03T07:52:18.025Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\Program.cs",
-              "RelativeDocumentMoniker": "BlazroWebAssemblyUI\\Client\\Program.cs",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\Program.cs",
-              "RelativeToolTip": "BlazroWebAssemblyUI\\Client\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABDAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T20:36:47.184Z"
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "IdentityServer\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "IdentityServer\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwEkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T23:08:26.043Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "ManualResetEventSlim.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\AppData\\Local\\Temp\\.vsdbgsrc\\c5a97e4e2bf154308543b519e39df69d65a6673c44714367671dc8a2d4ce1213\\ManualResetEventSlim.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\c5a97e4e2bf154308543b519e39df69d65a6673c44714367671dc8a2d4ce1213\\ManualResetEventSlim.cs",
-              "ToolTip": "C:\\Users\\karob\\AppData\\Local\\Temp\\.vsdbgsrc\\c5a97e4e2bf154308543b519e39df69d65a6673c44714367671dc8a2d4ce1213\\ManualResetEventSlim.cs",
-              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\c5a97e4e2bf154308543b519e39df69d65a6673c44714367671dc8a2d4ce1213\\ManualResetEventSlim.cs",
-              "ViewState": "AgIAAPUAAAAAAAAAAIBJwBkBAAAbAAAAAQAAAA==",
+              "DocumentIndex": 0,
+              "Title": "AuthorizationController.cs",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Controllers\\AuthorizationController.cs",
+              "RelativeDocumentMoniker": "IdentityServer\\Controllers\\AuthorizationController.cs",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Controllers\\AuthorizationController.cs",
+              "RelativeToolTip": "IdentityServer\\Controllers\\AuthorizationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T20:08:47.377Z"
+              "WhenOpened": "2025-11-01T23:01:41.152Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "IdentityServer\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "IdentityServer\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAQwGoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T08:23:43.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Client\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "BlazroWebAssemblyUI\\Client\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Client\\wwwroot\\index.html",
+              "RelativeToolTip": "BlazroWebAssemblyUI\\Client\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-01T20:50:28.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Client\\App.razor",
+              "RelativeDocumentMoniker": "BlazroWebAssemblyUI\\Client\\App.razor",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Client\\App.razor",
+              "RelativeToolTip": "BlazroWebAssemblyUI\\Client\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T20:43:23.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "IdentityServer\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "IdentityServer\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T08:16:17.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChangePassword.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\ChangePassword.cshtml.cs",
+              "RelativeDocumentMoniker": "IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\ChangePassword.cshtml.cs",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\ChangePassword.cshtml.cs",
+              "RelativeToolTip": "IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\ChangePassword.cshtml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwBkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T08:23:35.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExternalLogin.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
+              "RelativeDocumentMoniker": "IdentityServer\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
+              "RelativeToolTip": "IdentityServer\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAA0wFoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T20:58:18.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "IdentityServer\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "IdentityServer\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T08:16:19.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
               "Title": "IdentityServer",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\IdentityServer.csproj",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\IdentityServer.csproj",
               "RelativeDocumentMoniker": "IdentityServer\\IdentityServer.csproj",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\IdentityServer.csproj",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\IdentityServer.csproj",
               "RelativeToolTip": "IdentityServer\\IdentityServer.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2025-11-01T20:57:30.043Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ExternalLogin.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
-              "RelativeDocumentMoniker": "IdentityServer\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
-              "RelativeToolTip": "IdentityServer\\Areas\\Identity\\Pages\\Account\\ExternalLogin.cshtml.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T20:58:18.677Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Program.cs",
-              "RelativeDocumentMoniker": "IdentityServer\\Program.cs",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Program.cs",
-              "RelativeToolTip": "IdentityServer\\Program.cs",
-              "ViewState": "AgIAADkAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T15:10:29.892Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 16,
               "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Data\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Data\\ApplicationDbContext.cs",
               "RelativeToolTip": "IdentityServer\\Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-01T18:12:25.109Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AuthenticationService.js",
-              "DocumentMoniker": "C:\\Users\\karob\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.authentication\\7.0.19\\staticwebassets\\AuthenticationService.js",
-              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.authentication\\7.0.19\\staticwebassets\\AuthenticationService.js",
-              "ToolTip": "C:\\Users\\karob\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.authentication\\7.0.19\\staticwebassets\\AuthenticationService.js",
-              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.authentication\\7.0.19\\staticwebassets\\AuthenticationService.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAADoMgQAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2025-11-01T21:05:00.5Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "20251101212706_InitialSeeder.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\Migrations\\20251101212706_InitialSeeder.cs",
-              "RelativeDocumentMoniker": "IdentityServer\\Data\\Migrations\\20251101212706_InitialSeeder.cs",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\Migrations\\20251101212706_InitialSeeder.cs",
-              "RelativeToolTip": "IdentityServer\\Data\\Migrations\\20251101212706_InitialSeeder.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T21:27:06.155Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "20251101181343_OpenIddictDbSet.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\Migrations\\20251101181343_OpenIddictDbSet.cs",
-              "RelativeDocumentMoniker": "IdentityServer\\Data\\Migrations\\20251101181343_OpenIddictDbSet.cs",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\Migrations\\20251101181343_OpenIddictDbSet.cs",
-              "RelativeToolTip": "IdentityServer\\Data\\Migrations\\20251101181343_OpenIddictDbSet.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAABbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T18:13:43.364Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "MainLayout.razor",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\MainLayout.razor",
-              "RelativeDocumentMoniker": "BlazroWebAssemblyUI\\Client\\MainLayout.razor",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\MainLayout.razor",
-              "RelativeToolTip": "BlazroWebAssemblyUI\\Client\\MainLayout.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-01T20:43:22.404Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "App.razor",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\App.razor",
-              "RelativeDocumentMoniker": "BlazroWebAssemblyUI\\Client\\App.razor",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\App.razor",
-              "RelativeToolTip": "BlazroWebAssemblyUI\\Client\\App.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-01T20:43:23.267Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "_Imports.razor",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\_Imports.razor",
-              "RelativeDocumentMoniker": "BlazroWebAssemblyUI\\Client\\_Imports.razor",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\_Imports.razor",
-              "RelativeToolTip": "BlazroWebAssemblyUI\\Client\\_Imports.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-01T20:43:25.538Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "20251101181157_InitialCreate.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\Migrations\\20251101181157_InitialCreate.cs",
-              "RelativeDocumentMoniker": "IdentityServer\\Data\\Migrations\\20251101181157_InitialCreate.cs",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\Migrations\\20251101181157_InitialCreate.cs",
-              "RelativeToolTip": "IdentityServer\\Data\\Migrations\\20251101181157_InitialCreate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T18:11:58.054Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "MainLayout.razor",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\WebAssemblyUI\\Client\\MainLayout.razor",
-              "RelativeDocumentMoniker": "WebAssemblyUI\\Client\\MainLayout.razor",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\WebAssemblyUI\\Client\\MainLayout.razor",
-              "RelativeToolTip": "WebAssemblyUI\\Client\\MainLayout.razor",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-01T20:43:38.181Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 14,
               "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "IdentityServer\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Properties\\launchSettings.json",
-              "RelativeToolTip": "IdentityServer\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-01T18:10:23.774Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "RelativeDocumentMoniker": "IdentityServer\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "RelativeToolTip": "IdentityServer\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-01T23:08:26.043Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "IdentityServer.csproj",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\IdentityServer.csproj",
-              "RelativeDocumentMoniker": "IdentityServer\\IdentityServer.csproj",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\IdentityServer.csproj",
-              "RelativeToolTip": "IdentityServer\\IdentityServer.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-01T21:09:42.157Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\Properties\\launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Client\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "BlazroWebAssemblyUI\\Client\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Client\\Properties\\launchSettings.json",
               "RelativeToolTip": "BlazroWebAssemblyUI\\Client\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB4AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-11-01T21:02:03.33Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "index.html",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\wwwroot\\index.html",
-              "RelativeDocumentMoniker": "BlazroWebAssemblyUI\\Client\\wwwroot\\index.html",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\wwwroot\\index.html",
-              "RelativeToolTip": "BlazroWebAssemblyUI\\Client\\wwwroot\\index.html",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2025-11-01T20:50:28.974Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "ApplicationDbContextModelSnapshot.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
-              "RelativeDocumentMoniker": "IdentityServer\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
-              "RelativeToolTip": "IdentityServer\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
-              "ViewState": "AgIAALIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 15,
+              "Title": "AuthorizationController.cs",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\AppData\\Local\\SourceServer\\a4a9aaf5b7f35abf73c1d28d68ac58c69ac342f8af11ded3bccbb9526a2a8b03\\IdentityServer\\Controllers\\AuthorizationController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\SourceServer\\a4a9aaf5b7f35abf73c1d28d68ac58c69ac342f8af11ded3bccbb9526a2a8b03\\IdentityServer\\Controllers\\AuthorizationController.cs",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\AppData\\Local\\SourceServer\\a4a9aaf5b7f35abf73c1d28d68ac58c69ac342f8af11ded3bccbb9526a2a8b03\\IdentityServer\\Controllers\\AuthorizationController.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\SourceServer\\a4a9aaf5b7f35abf73c1d28d68ac58c69ac342f8af11ded3bccbb9526a2a8b03\\IdentityServer\\Controllers\\AuthorizationController.cs [Read Only]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAQAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T18:12:32.305Z"
+              "WhenOpened": "2025-11-03T07:51:38.501Z",
+              "EditorCaption": " [Read Only]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "BlazroWebAssemblyUI.Client.csproj",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj",
-              "RelativeDocumentMoniker": "BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj",
-              "RelativeToolTip": "BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-01T20:47:38.478Z"
+              "DocumentIndex": 33,
+              "Title": "20251103070553_InitialCreateSqLite.cs",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Migrations\\20251103070553_InitialCreateSqLite.cs",
+              "RelativeDocumentMoniker": "IdentityServer\\Migrations\\20251103070553_InitialCreateSqLite.cs",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Migrations\\20251103070553_InitialCreateSqLite.cs",
+              "RelativeToolTip": "IdentityServer\\Migrations\\20251103070553_InitialCreateSqLite.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwDQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T07:05:54.704Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 17,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "IdentityServer\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Properties\\launchSettings.json",
+              "RelativeToolTip": "IdentityServer\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-01T18:10:23.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\appsettings.json",
               "RelativeDocumentMoniker": "IdentityServer\\appsettings.json",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\appsettings.json",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\appsettings.json",
               "RelativeToolTip": "IdentityServer\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -467,23 +466,104 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 18,
               "Title": "appsettings.Development.json",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\appsettings.Development.json",
               "RelativeDocumentMoniker": "IdentityServer\\appsettings.Development.json",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\appsettings.Development.json",
               "RelativeToolTip": "IdentityServer\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-11-01T17:18:27.926Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 27,
+              "Title": "ManualResetEventSlim.cs",
+              "DocumentMoniker": "C:\\Users\\karob\\AppData\\Local\\Temp\\.vsdbgsrc\\c5a97e4e2bf154308543b519e39df69d65a6673c44714367671dc8a2d4ce1213\\ManualResetEventSlim.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\karob\\AppData\\Local\\Temp\\.vsdbgsrc\\c5a97e4e2bf154308543b519e39df69d65a6673c44714367671dc8a2d4ce1213\\ManualResetEventSlim.cs",
+              "ToolTip": "C:\\Users\\karob\\AppData\\Local\\Temp\\.vsdbgsrc\\c5a97e4e2bf154308543b519e39df69d65a6673c44714367671dc8a2d4ce1213\\ManualResetEventSlim.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\karob\\AppData\\Local\\Temp\\.vsdbgsrc\\c5a97e4e2bf154308543b519e39df69d65a6673c44714367671dc8a2d4ce1213\\ManualResetEventSlim.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T20:08:47.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SharedClass.cs",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Shared\\SharedClass.cs",
+              "RelativeDocumentMoniker": "BlazroWebAssemblyUI\\Shared\\SharedClass.cs",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Shared\\SharedClass.cs",
+              "RelativeToolTip": "BlazroWebAssemblyUI\\Shared\\SharedClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T20:43:19.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthenticationService.js",
+              "DocumentMoniker": "C:\\Users\\karob\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.authentication\\7.0.19\\staticwebassets\\AuthenticationService.js",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\karob\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.authentication\\7.0.19\\staticwebassets\\AuthenticationService.js",
+              "ToolTip": "C:\\Users\\karob\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.authentication\\7.0.19\\staticwebassets\\AuthenticationService.js",
+              "RelativeToolTip": "..\\..\\..\\..\\karob\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.authentication\\7.0.19\\staticwebassets\\AuthenticationService.js",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-01T21:05:00.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Client\\_Imports.razor",
+              "RelativeDocumentMoniker": "BlazroWebAssemblyUI\\Client\\_Imports.razor",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Client\\_Imports.razor",
+              "RelativeToolTip": "BlazroWebAssemblyUI\\Client\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T20:43:25.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\WebAssemblyUI\\Client\\MainLayout.razor",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\WebAssemblyUI\\Client\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\WebAssemblyUI\\Client\\MainLayout.razor",
+              "RelativeToolTip": "..\\..\\..\\..\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\WebAssemblyUI\\Client\\MainLayout.razor",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T20:43:38.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IdentityServer.csproj",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\IdentityServer.csproj",
+              "RelativeDocumentMoniker": "IdentityServer\\IdentityServer.csproj",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\IdentityServer.csproj",
+              "RelativeToolTip": "IdentityServer\\IdentityServer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-01T21:09:42.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BlazroWebAssemblyUI.Client.csproj",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj",
+              "RelativeDocumentMoniker": "BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj",
+              "RelativeToolTip": "BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-01T20:47:38.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
               "Title": "JwtSettings.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Helpers\\JwtSettings.cs",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Helpers\\JwtSettings.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Helpers\\JwtSettings.cs",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Helpers\\JwtSettings.cs",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Helpers\\JwtSettings.cs",
               "RelativeToolTip": "IdentityServer\\Helpers\\JwtSettings.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -491,11 +571,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "ManageNavPages.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
               "RelativeDocumentMoniker": "IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
               "RelativeToolTip": "IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
               "ViewState": "AgIAACYAAAAAAAAAAAAowD0AAABQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -503,11 +583,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\API_First\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\API_First\\Program.cs",
               "RelativeDocumentMoniker": "API_First\\Program.cs",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\API_First\\Program.cs",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\API_First\\Program.cs",
               "RelativeToolTip": "API_First\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -515,11 +595,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
               "RelativeDocumentMoniker": "IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
               "RelativeToolTip": "IdentityServer\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -527,49 +607,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "ScaffoldingReadMe.txt",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\ScaffoldingReadMe.txt",
               "RelativeDocumentMoniker": "IdentityServer\\ScaffoldingReadMe.txt",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\IdentityServer\\ScaffoldingReadMe.txt",
               "RelativeToolTip": "IdentityServer\\ScaffoldingReadMe.txt",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
               "WhenOpened": "2025-11-01T15:07:24.126Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "Orientation": 0,
-      "VerticalTabListWidth": 256,
-      "FloatingWindowState": {
-        "Id": "3e6fe8c5-efa4-490a-9f64-3013e1eb3cf9",
-        "Display": 1,
-        "X": 440,
-        "Y": 41,
-        "Width": 2283,
-        "Height": 1396,
-        "WindowState": 0
-      },
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 0,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "OpenIddictSeeder.cs",
-              "DocumentMoniker": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\Seeders\\OpenIddictSeeder.cs",
-              "RelativeDocumentMoniker": "IdentityServer\\Data\\Seeders\\OpenIddictSeeder.cs",
-              "ToolTip": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\IdentityServer\\Data\\Seeders\\OpenIddictSeeder.cs",
-              "RelativeToolTip": "IdentityServer\\Data\\Seeders\\OpenIddictSeeder.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBYAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T18:49:23.622Z",
-              "EditorCaption": ""
             }
           ]
         }

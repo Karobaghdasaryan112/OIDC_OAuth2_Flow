@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "d7wKz52f/64=",
+  "dgSpecHash": "J018xi6PW1w=",
   "success": true,
-  "projectFilePath": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Shared\\BlazroWebAssemblyUI.Shared.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Shared\\BlazroWebAssemblyUI.Shared.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\karapet.baghdasaryan\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\7.0.20\\microsoft.windowsdesktop.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\karapet.baghdasaryan\\.nuget\\packages\\microsoft.netcore.app.ref\\7.0.20\\microsoft.netcore.app.ref.7.0.20.nupkg.sha512",
+    "C:\\Users\\karapet.baghdasaryan\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\7.0.20\\microsoft.aspnetcore.app.ref.7.0.20.nupkg.sha512"
+  ],
   "logs": []
 }

@@ -12,6 +12,7 @@ builder.RootComponents.Add<HeadOutlet>("head::after");
 // ----------------- OIDC Authentication -----------------
 builder.Services.AddOidcAuthentication(options =>
 {
+    builder.Configuration.Bind("Oidc", options.ProviderOptions);
     options.ProviderOptions.Authority = "https://localhost:7176";
     options.ProviderOptions.ClientId = "BlazorUI";
     options.ProviderOptions.ResponseType = "code";
@@ -40,7 +41,6 @@ builder.Services.AddHttpClient("API_client", client =>
     client.BaseAddress = new Uri(builder.HostEnvironment.BaseAddress);
 });
 builder.Services.AddAuthorizationCore();
-// ??????????? ???????????? HttpClient ????????
 builder.Services.AddScoped(sp =>
     sp.GetRequiredService<IHttpClientFactory>().CreateClient("API_client")
 );

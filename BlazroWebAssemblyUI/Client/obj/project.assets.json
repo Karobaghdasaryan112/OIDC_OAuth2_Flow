@@ -493,7 +493,7 @@
           "build/Microsoft.NET.ILLink.Tasks.props": {}
         }
       },
-      "Microsoft.NET.Sdk.WebAssembly.Pack/9.0.8": {
+      "Microsoft.NET.Sdk.WebAssembly.Pack/9.0.9": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.Sdk.WebAssembly.Pack.props": {},
@@ -1060,7 +1060,7 @@
           "build/Microsoft.NET.ILLink.Tasks.props": {}
         }
       },
-      "Microsoft.NET.Sdk.WebAssembly.Pack/9.0.8": {
+      "Microsoft.NET.Sdk.WebAssembly.Pack/9.0.9": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.Sdk.WebAssembly.Pack.props": {},
@@ -1955,10 +1955,10 @@
         "tools/net7.0/illink.runtimeconfig.json"
       ]
     },
-    "Microsoft.NET.Sdk.WebAssembly.Pack/9.0.8": {
-      "sha512": "+JJYRyS8YoLMzLquskLfdF8RFp2PhN5v+lGCGDLHsywj3JHfSV/Zqo8+T0Fl0Xvoc9Js8YkrAWTnm7M2/3CniA==",
+    "Microsoft.NET.Sdk.WebAssembly.Pack/9.0.9": {
+      "sha512": "Nx4yF/l8YyzwHM+xBRFOSGv77mjBZP0XkImzLMdrSBGYPB32nEZNXTSwhH9viDhxMhGij+fVUjJj5iAtUdMBww==",
       "type": "package",
-      "path": "microsoft.net.sdk.webassembly.pack/9.0.8",
+      "path": "microsoft.net.sdk.webassembly.pack/9.0.9",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -1989,7 +1989,7 @@
         "build/Microsoft.NET.Sdk.WebAssembly.Pack.targets",
         "build/Wasm.web.config",
         "build/browser.runtimeconfig.template.json",
-        "microsoft.net.sdk.webassembly.pack.9.0.8.nupkg.sha512",
+        "microsoft.net.sdk.webassembly.pack.9.0.9.nupkg.sha512",
         "microsoft.net.sdk.webassembly.pack.nuspec",
         "tools/net472/Microsoft.NET.Sdk.WebAssembly.Pack.Tasks.dll",
         "tools/net472/Microsoft.NET.WebAssembly.Webcil.dll",
@@ -2141,27 +2141,27 @@
       "Microsoft.Extensions.Http >= 7.0.0",
       "Microsoft.NET.ILLink.Analyzers >= 7.0.100-1.23211.1",
       "Microsoft.NET.ILLink.Tasks >= 7.0.100-1.23211.1",
-      "Microsoft.NET.Sdk.WebAssembly.Pack >= 9.0.8"
+      "Microsoft.NET.Sdk.WebAssembly.Pack >= 9.0.9"
     ]
   },
   "packageFolders": {
-    "C:\\Users\\karob\\.nuget\\packages\\": {},
+    "C:\\Users\\karapet.baghdasaryan\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj",
+      "projectUniqueName": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj",
       "projectName": "BlazroWebAssemblyUI.Client",
-      "projectPath": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj",
-      "packagesPath": "C:\\Users\\karob\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Client\\obj\\",
+      "projectPath": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Client\\BlazroWebAssemblyUI.Client.csproj",
+      "packagesPath": "C:\\Users\\karapet.baghdasaryan\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\karapet.baghdasaryan\\Source\\Repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Client\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\karob\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\karapet.baghdasaryan\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -2171,14 +2171,15 @@
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "C:\\Program Files\\dotnet\\library-packs": {},
-        "https://api.nuget.org/v3/index.json": {}
+        "https://api.nuget.org/v3/index.json": {},
+        "https://nuget.sitefinity.com/nuget": {}
       },
       "frameworks": {
         "net7.0": {
           "targetAlias": "net7.0",
           "projectReferences": {
-            "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Shared\\BlazroWebAssemblyUI.Shared.csproj": {
-              "projectPath": "C:\\Users\\karob\\source\\repos\\simpleRealizationOf_OIDC_OAuth2\\BlazroWebAssemblyUI\\Shared\\BlazroWebAssemblyUI.Shared.csproj"
+            "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Shared\\BlazroWebAssemblyUI.Shared.csproj": {
+              "projectPath": "C:\\Users\\karapet.baghdasaryan\\source\\repos\\OIDC_OAuth2_Flow\\BlazroWebAssemblyUI\\Shared\\BlazroWebAssemblyUI.Shared.csproj"
             }
           }
         }
@@ -2231,7 +2232,7 @@
           "Microsoft.NET.Sdk.WebAssembly.Pack": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[9.0.8, )",
+            "version": "[9.0.9, )",
             "autoReferenced": true
           }
         },
@@ -2248,7 +2249,19 @@
         "warn": true,
         "downloadDependencies": [
           {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[7.0.20, 7.0.20]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[7.0.20, 7.0.20]"
+          },
+          {
             "name": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
+            "version": "[7.0.20, 7.0.20]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
             "version": "[7.0.20, 7.0.20]"
           }
         ],
@@ -2257,7 +2270,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\RuntimeIdentifierGraph.json"
       }
     },
     "runtimes": {

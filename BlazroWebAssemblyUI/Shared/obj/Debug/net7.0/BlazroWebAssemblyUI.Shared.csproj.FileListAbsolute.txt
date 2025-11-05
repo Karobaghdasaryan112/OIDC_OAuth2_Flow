@@ -9,3 +9,15 @@ C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\BlazroWebAssemblyUI\
 C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\refint\BlazroWebAssemblyUI.Shared.dll
 C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\BlazroWebAssemblyUI.Shared.pdb
 C:\Users\karob\source\repos\simpleRealizationOf_OIDC_OAuth2\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\ref\BlazroWebAssemblyUI.Shared.dll
+C:\Users\karapet.baghdasaryan\Source\Repos\OIDC_OAuth2_Flow\BlazroWebAssemblyUI\Shared\bin\Debug\net7.0\BlazroWebAssemblyUI.Shared.deps.json
+C:\Users\karapet.baghdasaryan\Source\Repos\OIDC_OAuth2_Flow\BlazroWebAssemblyUI\Shared\bin\Debug\net7.0\BlazroWebAssemblyUI.Shared.dll
+C:\Users\karapet.baghdasaryan\Source\Repos\OIDC_OAuth2_Flow\BlazroWebAssemblyUI\Shared\bin\Debug\net7.0\BlazroWebAssemblyUI.Shared.pdb
+C:\Users\karapet.baghdasaryan\Source\Repos\OIDC_OAuth2_Flow\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\BlazroWebAssemblyUI.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karapet.baghdasaryan\Source\Repos\OIDC_OAuth2_Flow\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\BlazroWebAssemblyUI.Shared.AssemblyInfoInputs.cache
+C:\Users\karapet.baghdasaryan\Source\Repos\OIDC_OAuth2_Flow\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\BlazroWebAssemblyUI.Shared.AssemblyInfo.cs
+C:\Users\karapet.baghdasaryan\Source\Repos\OIDC_OAuth2_Flow\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\BlazroWebAssemblyUI.Shared.csproj.CoreCompileInputs.cache
+C:\Users\karapet.baghdasaryan\Source\Repos\OIDC_OAuth2_Flow\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\BlazroWebAssemblyUI.Shared.sourcelink.json
+C:\Users\karapet.baghdasaryan\Source\Repos\OIDC_OAuth2_Flow\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\BlazroWebAssemblyUI.Shared.dll
+C:\Users\karapet.baghdasaryan\Source\Repos\OIDC_OAuth2_Flow\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\refint\BlazroWebAssemblyUI.Shared.dll
+C:\Users\karapet.baghdasaryan\Source\Repos\OIDC_OAuth2_Flow\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\BlazroWebAssemblyUI.Shared.pdb
+C:\Users\karapet.baghdasaryan\Source\Repos\OIDC_OAuth2_Flow\BlazroWebAssemblyUI\Shared\obj\Debug\net7.0\ref\BlazroWebAssemblyUI.Shared.dll
